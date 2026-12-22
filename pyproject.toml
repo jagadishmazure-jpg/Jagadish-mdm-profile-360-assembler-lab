@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "profile360"
+version = "0.1.0"
+description = "Assemble a 360 profile: golden entity + relationships + interaction timeline + zero-copy references (offline, stdlib only)."
+requires-python = ">=3.10"
+license = { text = "MIT" }
+dependencies = []
+
+[tool.setuptools]
+packages = ["profile360"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
